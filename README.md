@@ -1,0 +1,2 @@
+# democracybutitsweird.github.io
+Democracy!
